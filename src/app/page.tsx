@@ -42,7 +42,7 @@ export default function Home() {
               Biography
             </p>
             <h1 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-              Francis Lloyd Holland
+              Atty. Francis Lloyd Holland
             </h1>
             <p className="mt-2 text-sm font-medium text-zinc-600 dark:text-zinc-300">
               American Attorney · Educator · Chess Enthusiast
