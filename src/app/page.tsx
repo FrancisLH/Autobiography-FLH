@@ -48,9 +48,8 @@ export default function Home() {
               American Attorney · Educator · Chess Enthusiast
             </p>
             <p className="mt-3 max-w-xl text-base leading-7 text-zinc-600 dark:text-zinc-400">
-              Hello, Finn and Francis! A life dedicated to intellectual
-              curiosity, independent thought, education, and meaningful
-              connections across cultures.
+              A life dedicated to intellectual curiosity, independent thought,
+              education, and meaningful connections across cultures.
             </p>
           </div>
         </section>
