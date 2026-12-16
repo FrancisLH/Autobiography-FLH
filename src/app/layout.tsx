@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Francis Lloyd Holland — Biography",
+  title: "Atty. Francis Lloyd Holland",
   description:
     "American attorney, educator, chess enthusiast, and co-founder of the Hanoi Lucky Chess Club.",
 };
