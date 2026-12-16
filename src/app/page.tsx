@@ -41,7 +41,7 @@ export default function Home() {
             <p className="text-sm font-medium uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
               Biography
             </p>
-            <h1 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h1 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">
               Atty. Francis Lloyd Holland
             </h1>
             <p className="mt-2 text-sm font-medium text-zinc-600 dark:text-zinc-300">
